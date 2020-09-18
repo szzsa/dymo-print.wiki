@@ -1,6 +1,12 @@
-# Generic Terms of Service
-________________________________________
-## Terms of Service ("Terms")
+# DYMO Print Add-on
+
+## [Home](https://github.com/szzsa/dymo-print/wiki)
+## [User Guide](https://github.com/szzsa/dymo-print/wiki/User-Guide)
+## [Terms](https://github.com/szzsa/dymo-print/wiki/Terms-of-Service)
+## [Privacy Policy](https://github.com/szzsa/dymo-print/wiki/Privacy-Policy)
+## [Support](https://github.com/szzsa/dymo-print/wiki/Support)
+______________________________________
+# Terms of Service
 
 Last updated: 17.09.2020 
 
@@ -26,6 +32,6 @@ We have no control over, and assumes no responsibility for, the content, privacy
 
 We reserve the right, at our sole discretion, to modify or replace these Terms at any time.
 
-Contact Us
+### Contact Us
 
 If you have any questions about these Terms, please contact us.
