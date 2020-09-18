@@ -9,3 +9,4 @@ ______________________________________
 # Home
 
 DYMO Print Add-on provides easy to use menu item in Google Sheets which helps to print the selected rows to a Dymo printer.
+![DYMO Print](https://github.com/szzsa/dymo-print/raw/gh-pages/assets/img/dymo_print.png)
